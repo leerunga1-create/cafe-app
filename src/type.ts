@@ -1,4 +1,10 @@
-export type Category = "커피" | "차·라테" | "에이드·스무디" | "디저트"
+export type Category =
+    | "햄버거"
+    | "핫도그"
+    | "피자"
+    | "면류"
+    | "사이드"
+    | "음료";
 export type Tab = "전체" | Category
 
 export type Menu = {

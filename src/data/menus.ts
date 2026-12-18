@@ -2,13 +2,8 @@ import type { Menu, Tab } from "../type";
 
 
 
-export type Category =
-    | "햄버거"
-    | "핫도그"
-    | "피자"
-    | "면류"
-    | "사이드"
-    | "음료";
+// 카테고리 탭에 보여 줄 이름 ("전체"는 모든 메뉴)
+export const categories: Tab[] = ["전체", "햄버거", "핫도그", "피자", "면류", "사이드", "음료"];
 
 export const menus: Menu[] = [
     { id: 1, name: "오리지널 치즈버거", category: "햄버거", price: 4000, emoji: "🍔", color: "#FEF3C7", desc: "기본에 충실한 수제 치즈버거입니다." },
